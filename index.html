@@ -13,6 +13,7 @@
  padding:0;
  box-sizing:border-box;
  font-family:'Poppins',sans-serif;
+ scroll-behavior:smooth;
 }
 
 body{
@@ -28,27 +29,28 @@ body{
  100%{background-position:0% 50%}
 }
 
+/* HEADER */
 header{
  display:flex;
  justify-content:space-between;
- padding:20px 40px;
+ padding:10px 20px;
  position:fixed;
  width:100%;
  top:0;
 }
 
 .logo{
- font-size:22px;
+ font-size:18px;
  font-weight:700;
 }
 
 nav a{
  color:white;
- margin-left:15px;
- padding:6px 12px;
- border-radius:20px;
+ margin-left:8px;
+ padding:4px 10px;
+ border-radius:15px;
  text-decoration:none;
- transition:0.3s;
+ font-size:14px;
  border:1px solid rgba(255,255,255,0.3);
 }
 
@@ -57,60 +59,70 @@ nav a:hover{
  color:#764ba2;
 }
 
+/* HERO */
 .hero{
- height:100vh;
- display:flex;
- flex-direction:column;
- justify-content:center;
- align-items:center;
+ padding:90px 15px 30px;
  text-align:center;
 }
 
 .hero h1{
- font-size:48px;
+ font-size:28px;
+}
+
+.hero p{
+ font-size:14px;
 }
 
 .btn{
- margin-top:20px;
- padding:12px 25px;
+ margin-top:10px;
+ padding:8px 15px;
  border:none;
- border-radius:30px;
+ border-radius:20px;
  background:white;
  color:#764ba2;
  cursor:pointer;
- transition:0.3s;
+ font-size:14px;
 }
 
-.btn:hover{
- transform:scale(1.1);
-}
-
+/* SECTIONS */
 section{
- padding:80px 40px;
+ padding:25px 15px;
 }
 
+h2{
+ font-size:20px;
+ margin-bottom:10px;
+}
+
+/* CARD */
 .card{
  background:rgba(255,255,255,0.15);
- padding:20px;
- margin-top:15px;
- border-radius:15px;
- backdrop-filter:blur(10px);
- transition:0.3s;
+ padding:12px;
+ margin-top:8px;
+ border-radius:10px;
+ backdrop-filter:blur(8px);
 }
 
-.card:hover{
- transform:translateY(-5px);
+.card ul{
+ padding-left:18px;
 }
 
+.card li{
+ margin-bottom:4px;
+ font-size:14px;
+}
+
+/* POPUP */
 .popup{
  position:fixed;
- bottom:20px;
- right:20px;
+ bottom:15px;
+ right:15px;
  background:white;
  color:black;
- padding:15px;
- border-radius:10px;
+ padding:10px;
+ border-radius:8px;
  display:none;
+ font-size:13px;
 }
 </style>
 </head>
@@ -136,14 +148,24 @@ section{
 <section id="about">
 <h2>About</h2>
 <div class="card">
-Aspiring Java Full Stack Developer with experience in Java, HTML, CSS, JavaScript, MySQL.
+<ul>
+<li>Aspiring Java Full Stack Developer</li>
+<li>Skilled in Java, HTML, CSS, JavaScript</li>
+<li>Interested in scalable applications</li>
+</ul>
 </div>
 </section>
 
 <section id="skills">
 <h2>Skills</h2>
 <div class="card">
-Java | HTML | CSS | JavaScript | MySQL | GitHub
+<ul>
+<li>Java Programming</li>
+<li>HTML, CSS, JavaScript</li>
+<li>MySQL Database</li>
+<li>Git & GitHub</li>
+<li>MS Office</li>
+</ul>
 </div>
 </section>
 
@@ -151,14 +173,21 @@ Java | HTML | CSS | JavaScript | MySQL | GitHub
 <h2>Projects</h2>
 
 <div class="card">
-Student Management System (CRUD using Java, MySQL)
+<h3>Student Management System</h3>
+<ul>
+<li>Built using Java, HTML, CSS, MySQL</li>
+<li>CRUD operations implemented</li>
+<li>User-friendly interface</li>
+</ul>
 </div>
 
 <div class="card">
-Portfolio Website  
-<br>
-<a href="https://ramya0212.github.io/My-mini-portfolio/" target="_blank" style="color:#fff;">Live Demo 1</a><br>
-<a href="https://ramya0212.github.io/mini-portfolio/" target="_blank" style="color:#fff;">Live Demo 2</a>
+<h3>Portfolio Website</h3>
+<ul>
+<li>Developed using HTML & CSS</li>
+<li><a href="https://ramya0212.github.io/My-mini-portfolio/" target="_blank" style="color:#fff;">Live Demo 1</a></li>
+<li><a href="https://ramya0212.github.io/mini-portfolio/" target="_blank" style="color:#fff;">Live Demo 2</a></li>
+</ul>
 </div>
 
 </section>
@@ -166,10 +195,12 @@ Portfolio Website
 <section id="contact">
 <h2>Contact</h2>
 <div class="card">
-📞 7094699066 <br>
-📧 ramyadivyaa2002@gmail.com <br>
-<a href="https://github.com/ramya0212" target="_blank" style="color:#fff;">GitHub</a><br>
-<a href="https://www.linkedin.com/in/ramya-anbazhagan-27ab9b213" target="_blank" style="color:#fff;">LinkedIn</a>
+<ul>
+<li>📞 7094699066</li>
+<li>📧 ramyadivyaa2002@gmail.com</li>
+<li><a href="https://github.com/ramya0212" target="_blank" style="color:#fff;">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/ramya-anbazhagan-27ab9b213" target="_blank" style="color:#fff;">LinkedIn</a></li>
+</ul>
 </div>
 </section>
 
@@ -180,7 +211,7 @@ function showPopup(){
  document.getElementById('popup').style.display='block';
  setTimeout(()=>{
   document.getElementById('popup').style.display='none';
- },3000);
+ },2000);
 }
 </script>
 

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramya Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:'Poppins',sans-serif;
+}
+
+body{
+ background: linear-gradient(135deg,#667eea,#764ba2,#ff758c);
+ background-size:400% 400%;
+ animation: gradientBG 10s ease infinite;
+ color:white;
+}
+
+@keyframes gradientBG{
+ 0%{background-position:0% 50%}
+ 50%{background-position:100% 50%}
+ 100%{background-position:0% 50%}
+}
+
+header{
+ display:flex;
+ justify-content:space-between;
+ padding:20px 40px;
+ position:fixed;
+ width:100%;
+ top:0;
+}
+
+.logo{
+ font-size:22px;
+ font-weight:700;
+}
+
+nav a{
+ color:white;
+ margin-left:15px;
+ padding:6px 12px;
+ border-radius:20px;
+ text-decoration:none;
+ transition:0.3s;
+ border:1px solid rgba(255,255,255,0.3);
+}
+
+nav a:hover{
+ background:white;
+ color:#764ba2;
+}
+
+.hero{
+ height:100vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+}
+
+.hero h1{
+ font-size:48px;
+}
+
+.btn{
+ margin-top:20px;
+ padding:12px 25px;
+ border:none;
+ border-radius:30px;
+ background:white;
+ color:#764ba2;
+ cursor:pointer;
+ transition:0.3s;
+}
+
+.btn:hover{
+ transform:scale(1.1);
+}
+
+section{
+ padding:80px 40px;
+}
+
+.card{
+ background:rgba(255,255,255,0.15);
+ padding:20px;
+ margin-top:15px;
+ border-radius:15px;
+ backdrop-filter:blur(10px);
+ transition:0.3s;
+}
+
+.card:hover{
+ transform:translateY(-5px);
+}
+
+.popup{
+ position:fixed;
+ bottom:20px;
+ right:20px;
+ background:white;
+ color:black;
+ padding:15px;
+ border-radius:10px;
+ display:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Ramya</div>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Ramya Anbazhagan</h1>
+<p>Java Full Stack Developer</p>
+<button class="btn" onclick="showPopup()">Hire Me</button>
+</div>
+
+<section id="about">
+<h2>About</h2>
+<div class="card">
+Aspiring Java Full Stack Developer with experience in Java, HTML, CSS, JavaScript, MySQL.
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="card">
+Java | HTML | CSS | JavaScript | MySQL | GitHub
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="card">
+Student Management System (CRUD using Java, MySQL)
+</div>
+
+<div class="card">
+Portfolio Website  
+<br>
+<a href="https://ramya0212.github.io/My-mini-portfolio/" target="_blank" style="color:#fff;">Live Demo 1</a><br>
+<a href="https://ramya0212.github.io/mini-portfolio/" target="_blank" style="color:#fff;">Live Demo 2</a>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+📞 7094699066 <br>
+📧 ramyadivyaa2002@gmail.com <br>
+<a href="https://github.com/ramya0212" target="_blank" style="color:#fff;">GitHub</a><br>
+<a href="https://www.linkedin.com/in/ramya-anbazhagan-27ab9b213" target="_blank" style="color:#fff;">LinkedIn</a>
+</div>
+</section>
+
+<div class="popup" id="popup">Thanks for visiting! 😊</div>
+
+<script>
+function showPopup(){
+ document.getElementById('popup').style.display='block';
+ setTimeout(()=>{
+  document.getElementById('popup').style.display='none';
+ },3000);
+}
+</script>
+
+</body>
+</html>
